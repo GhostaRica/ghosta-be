@@ -9,6 +9,7 @@ export const nl: Messages = {
     self: 'Deze site draait op mijn eigen server en laadt niets van derden.',
   },
   now: 'nu',
+  topics: { All: 'Alles', Music: 'Muziek', Web: 'Web', Apps: 'Apps' },
   snek: {
     label: 'Por de skeletsnek',
     lines: ['Hé! Pas op mijn ribben.', 'Bij mij op de server werkt het.', 'De cloud is een mini-pc. Ik heb het nagekeken.', 'Nog één keer en ik roep de rest.'],
@@ -45,5 +46,14 @@ export const nl: Messages = {
   },
   server: {
     drawing: 'Een Raspberry Pi, met een pijl naar de mini-pc die hem verving',
+  },
+  projects: {
+    title: 'Projecten',
+    metaTitle: 'Projecten van Roland Moons',
+    description: 'Een Discordbot, muziektools en websites, en het verhaal achter elk ervan.',
+    intro: 'Muziektools, een Discordbot en websites. Open er een om te zien hoe het werkt en hoe het in de loop der tijd veranderde.',
+    snekAlt: 'Snek met een grafsteen als hoofd en een mok koffie',
+    all: 'Alle projecten',
+    filter: 'Filter op onderwerp',
   },
 }

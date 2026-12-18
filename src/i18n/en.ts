@@ -7,6 +7,7 @@ export const en = {
     self: 'This site runs on my own server and loads nothing from third parties.',
   },
   now: 'now',
+  topics: { All: 'All', Music: 'Music', Web: 'Web', Apps: 'Apps' },
   snek: {
     label: 'Poke the skeleton snek',
     lines: ['Hey! Watch the ribs.', 'Runs fine on my server.', 'The cloud is a mini PC. I checked.', 'One more and I’m calling the others.'],
@@ -43,6 +44,15 @@ export const en = {
   },
   server: {
     drawing: 'A Raspberry Pi, with an arrow to the mini PC that replaced it',
+  },
+  projects: {
+    title: 'Projects',
+    metaTitle: 'Projects by Roland Moons',
+    description: 'A Discord bot, music tools and websites, and the story behind each of them.',
+    intro: 'Music tools, a Discord bot and websites. Open one to see how it works and how it changed over time.',
+    snekAlt: 'Snek with a gravestone for a head, holding a mug of coffee',
+    all: 'All projects',
+    filter: 'Filter by topic',
   },
 }
 

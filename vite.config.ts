@@ -2,6 +2,8 @@ import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 import type {} from 'vite-ssg'
 
+const pages = ['', '/projects']
+
 export default defineConfig({
   plugins: [vue()],
   // DevTools then shows each rule's own file and line (BaseButton.vue:53) instead of an anonymous <style> tag
@@ -10,6 +12,6 @@ export default defineConfig({
     // /projects/ripa -> projects/ripa/index.html, which any static web server can serve
     dirStyle: 'nested',
     // / itself shows the English home page until the script in index.html picks the language
-    includedRoutes: () => ['/', '/en', '/nl'],
+    includedRoutes: () => ['/', ...pages.map((page) => `/en${page}`), ...pages.map((page) => `/nl${page}`)],
   },
 })

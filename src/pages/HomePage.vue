@@ -5,6 +5,7 @@ import BaseIllustration from '../components/core/BaseIllustration.vue'
 import heroWide from '../assets/hero-wide.webp'
 import heroSmall from '../assets/hero-small.webp'
 import hero from '../assets/hero.webp'
+import roland from '../assets/roland.webp'
 import PokeableSnek from '../components/PokeableSnek.vue'
 import ProjectCard from '../components/ProjectCard.vue'
 import { projects } from '../data/projects'
@@ -76,6 +77,20 @@ const featured = projects.filter((project) => project.featured)
     </div>
 
     <BaseIllustration name="server" :label="m.server.drawing" />
+  </section>
+
+  <section id="about" class="band split split--photo">
+    <img class="sticker portrait" :src="roland" :alt="m.home.aboutPhotoAlt" width="701" height="700" loading="lazy" />
+
+    <div>
+      <h2>{{ m.home.aboutTitle }}</h2>
+
+      <p class="lead">{{ m.home.about[0] }}</p>
+
+      <p>{{ m.home.about[1] }}</p>
+
+      <BaseButton :to="to('/hobbies')">{{ m.home.hobbiesCta }}</BaseButton>
+    </div>
   </section>
 </template>
 
@@ -188,6 +203,18 @@ h1 {
   gap: clamp(2.25rem, 6vw, 5.5rem);
 }
 
+.split--photo {
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+}
+
+.portrait {
+  rotate: -2deg;
+}
+
+.lead + p {
+  margin-top: 1em;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .arrows :deep(path) {
     opacity: 0.8;
@@ -233,8 +260,14 @@ h1 {
   }
 }
 @media (max-width: 760px) {
-  .split {
+  .split,
+  .split--photo {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .portrait {
+    width: min(94%, 21.25rem);
+    margin-inline: auto;
   }
 }
 </style>

@@ -28,6 +28,13 @@ export const en = {
     serverText:
       'My passwords, wallpapers and music sync through my own Nextcloud. The same mini PC runs Snatchk and this website.',
     serverCta: 'About the server',
+    aboutTitle: 'I used to take my toys apart',
+    aboutPhotoAlt: 'Roland in a long coat in the snow, holding the Wolf’s Gravestone, a sword he 3D printed and painted',
+    about: [
+      'While other kids played with their toys, I wanted to know what was inside. I spent hours on LEGO Technic, and that curiosity later moved to computers and code.',
+      'These days I also have a 3D printer and a laser engraver to turn ideas into things you can hold. Away from the screen, I play guitar.',
+    ],
+    hobbiesCta: 'See what I make',
   },
   server: {
     drawing: 'A Raspberry Pi, with an arrow to the mini PC that replaced it',

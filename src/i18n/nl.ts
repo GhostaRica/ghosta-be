@@ -30,6 +30,13 @@ export const nl: Messages = {
     serverText:
       'Mijn wachtwoorden, achtergronden en muziek synchroniseren via mijn eigen Nextcloud. Dezelfde mini-pc draait Snatchk en deze website.',
     serverCta: 'Over de server',
+    aboutTitle: 'Vroeger haalde ik mijn speelgoed uit elkaar',
+    aboutPhotoAlt: 'Roland in een lange jas in de sneeuw, met de Wolf’s Gravestone, een zwaard dat hij 3D-printte en schilderde',
+    about: [
+      'Terwijl andere kinderen met hun speelgoed speelden, wilde ik weten wat erin zat. Ik bouwde urenlang met LEGO Technic, en die nieuwsgierigheid ging later over naar computers en code.',
+      'Tegenwoordig heb ik ook een 3D-printer en een lasergraveerder om ideeën om te zetten in iets dat je kunt vastnemen. Weg van het scherm speel ik gitaar.',
+    ],
+    hobbiesCta: 'Bekijk wat ik maak',
   },
   server: {
     drawing: 'Een Raspberry Pi, met een pijl naar de mini-pc die hem verving',

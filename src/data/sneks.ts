@@ -16,5 +16,14 @@ export const sneks: Snek[] = Object.entries(files)
 
 export const snekById = (id: string) => sneks.find((snek) => snek.id === id)
 
+/**
+ * A snek that looks random but is always the same for the same text, so the prerendered page
+ * and the browser agree. Different texts mostly get different sneks.
+ */
+export function snekFor(text: string): Snek {
+  const hash = [...text].reduce((sum, char) => (sum * 31 + char.charCodeAt(0)) >>> 0, 7)
+  return sneks[hash % sneks.length]!
+}
+
 /** Ghosta isn't found by peeking: poke it in the hero instead */
 export const OWNER_SNEK = 'ghosta'

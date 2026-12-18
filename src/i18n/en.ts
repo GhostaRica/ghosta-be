@@ -68,6 +68,16 @@ export const en = {
     history: 'How it got here',
     next: 'Next project',
   },
+  hobbies: {
+    title: 'Hobby projects',
+    metaTitle: 'Hobby projects by Roland Moons',
+    description: 'Things I make away from the keyboard: 3D printed and painted props from games, and more.',
+    intro: 'Things I make away from the keyboard, with a 3D printer, paint and whatever else the idea needs. The props are printed from models I found on Thingiverse and finished by hand.',
+    snekAlt: 'Snek in a witch’s hat with a staff and a book',
+    soon: 'Photos coming soon',
+    model: 'The 3D model on Thingiverse',
+    photos: 'Photos',
+  },
   server: {
     title: 'My own server',
     description: 'From a Raspberry Pi to a mini PC: the home server behind my passwords, music, Discord bot and this website.',

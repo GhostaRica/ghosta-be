@@ -70,6 +70,16 @@ export const nl: Messages = {
     history: 'Hoe het zover kwam',
     next: 'Volgend project',
   },
+  hobbies: {
+    title: 'Hobbyprojecten',
+    metaTitle: 'Hobbyprojecten van Roland Moons',
+    description: 'Wat ik maak als ik niet achter het toetsenbord zit: 3D-geprinte en geschilderde props uit games, en meer.',
+    intro: 'Wat ik maak als ik niet achter het toetsenbord zit, met een 3D-printer, verf en wat het idee verder nodig heeft. De props zijn geprint van modellen die ik op Thingiverse vond, en met de hand afgewerkt.',
+    snekAlt: 'Snek met een heksenhoed, een staf en een boek',
+    soon: 'Foto’s volgen nog',
+    model: 'Het 3D-model op Thingiverse',
+    photos: 'Foto’s',
+  },
   server: {
     title: 'Mijn eigen server',
     description: 'Van een Raspberry Pi naar een mini-pc: de server thuis achter mijn wachtwoorden, muziek, Discordbot en deze website.',

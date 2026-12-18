@@ -6,6 +6,7 @@ import HomePage from './pages/HomePage.vue'
 const ProjectsPage = () => import('./pages/ProjectsPage.vue')
 const ProjectPage = () => import('./pages/ProjectPage.vue')
 const ServerPage = () => import('./pages/ServerPage.vue')
+const HobbiesPage = () => import('./pages/HobbiesPage.vue')
 
 // Every page exists once per language: /en/projects and /nl/projects
 export const routes: RouteRecordRaw[] = [
@@ -24,6 +25,7 @@ export const routes: RouteRecordRaw[] = [
           if (!findProject(String(to.params.slug))) return { path: `${prefix}/404`, replace: true }
         },
       },
+      { path: `${prefix}/hobbies`, component: HobbiesPage, meta },
       { path: `${prefix}/server`, component: ServerPage, meta },
     ]
   }),

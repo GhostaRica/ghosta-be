@@ -71,7 +71,58 @@ export const nl: Messages = {
     next: 'Volgend project',
   },
   server: {
+    title: 'Mijn eigen server',
+    description: 'Van een Raspberry Pi naar een mini-pc: de server thuis achter mijn wachtwoorden, muziek, Discordbot en deze website.',
+    intro:
+      'Ik bezit graag zelf de dingen waar ik op vertrouw. Mijn wachtwoorden, muziek en achtergronden, mijn Discordbot en deze website staan allemaal op een kleine machine thuis.',
     drawing: 'Een Raspberry Pi, met een pijl naar de mini-pc die hem verving',
+    storyTitle: 'Hoe het groeide',
+    story: [
+      {
+        title: 'Een Raspberry Pi voor Snatchk',
+        text: 'In het begin had de server één taak: mijn Discordbot online houden.',
+      },
+      {
+        title: 'Overal mijn wachtwoorden',
+        text: 'Mijn wachtwoorden zaten in Chrome. Dat synchroniseerde wel, maar niet naar elk toestel dat ik gebruik, zoals mijn Steam Deck. Ik wilde één wachtwoorddatabase die overal synchroniseert, dus probeerde ik Nextcloud op de Pi. Het werkte, alleen heel traag.',
+      },
+      {
+        title: 'Een tweedehands mini-pc',
+        text: 'Daarom kocht ik goedkoop een HP mini-pc zonder geheugen, en vulde ik die aan met onderdelen uit oude laptops.',
+      },
+      {
+        title: 'Back-ups, want nu telt het',
+        text: 'Toen er steeds meer van mijn leven op stond, was een kapotte schijf geen optie meer. Er worden nu degelijk back-ups van gemaakt.',
+      },
+    ],
+    specsTitle: 'De machine',
+    photoAlt: 'De HP ProDesk mini-pc met een schijvenbehuizing erbovenop',
+    specs: [
+      ['Model', 'HP ProDesk mini-pc'],
+      ['Processor', 'Intel Core i5-6500T, 4 kernen op 2,5 GHz'],
+      ['Geheugen', 'Uit oude laptops gehaald'],
+    ],
+    runsTitle: 'Wat erop draait',
+    runs: [
+      {
+        name: 'Nextcloud',
+        text: 'Synchroniseert mijn wachtwoorddatabase, meer dan 2.000 achtergronden met art uit games die ik graag speel, en zo’n 40 GB muziek.',
+      },
+      { name: 'Snatchk', text: 'Mijn Discordbot, die muziek speelt en meepraat.', project: 'snatchk' },
+      { name: 'Deze website', text: 'Je bekijkt hem nu.', project: 'ghosta-be' },
+      {
+        name: 'Proxy voor gameservers',
+        text: 'Af en toe host ik een server voor vrienden: Minecraft, Palworld, Satisfactory, wat we op dat moment spelen. De mini-pc is de proxy ervoor.',
+      },
+    ],
+    quote:
+      'Mijn muziek streamt van mijn eigen server. Ik heb alle voordelen van streaming, en niemand kan een nummer van me afpakken door het offline te halen.',
+    relatedTitle: 'Dat zie je in wat ik bouw',
+    related: [
+      { project: 'ripa', text: 'vult die muziekbibliotheek met bestanden die ik houd, getagd en gesorteerd.' },
+      { project: 'b-side-index', text: 'kijkt in mijn eigen muziekserver terwijl ik surf.' },
+      { project: 'ghosta-be', text: 'wordt geserveerd vanaf diezelfde mini-pc.' },
+    ],
   },
   viewer: { label: 'Fotoweergave', previous: 'Vorige foto', next: 'Volgende foto', close: 'Sluiten' },
 }

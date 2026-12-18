@@ -69,7 +69,58 @@ export const en = {
     next: 'Next project',
   },
   server: {
+    title: 'My own server',
+    description: 'From a Raspberry Pi to a mini PC: the home server behind my passwords, music, Discord bot and this website.',
+    intro:
+      'I like owning the things I depend on. My passwords, music and wallpapers, my Discord bot and this website all live on a small machine at home.',
     drawing: 'A Raspberry Pi, with an arrow to the mini PC that replaced it',
+    storyTitle: 'How it grew',
+    story: [
+      {
+        title: 'A Raspberry Pi for Snatchk',
+        text: 'At first the server had one job: keeping my Discord bot online.',
+      },
+      {
+        title: 'Passwords everywhere',
+        text: 'My passwords lived in Chrome. It synced, but not to every device I use, like my Steam Deck. I wanted one password database that syncs everywhere, so I tried Nextcloud on the Pi. It ran, just very slowly.',
+      },
+      {
+        title: 'A second-hand mini PC',
+        text: 'So I bought a cheap HP mini PC that came without memory, and filled it with parts saved from old laptops.',
+      },
+      {
+        title: 'Backups, because it matters now',
+        text: 'Once more of my life lived on it, a failing disk stopped being an option. It’s properly backed up these days.',
+      },
+    ],
+    specsTitle: 'The machine',
+    photoAlt: 'The HP ProDesk mini PC with a drive enclosure on top',
+    specs: [
+      ['Model', 'HP ProDesk mini PC'],
+      ['Processor', 'Intel Core i5-6500T, 4 cores at 2.5 GHz'],
+      ['Memory', 'Saved from old laptops'],
+    ],
+    runsTitle: 'What runs on it',
+    runs: [
+      {
+        name: 'Nextcloud',
+        text: 'Syncs my password database, more than 2,000 wallpapers of art from games I love, and about 40 GB of music.',
+      },
+      { name: 'Snatchk', text: 'My Discord bot, which plays music and chats.', project: 'snatchk' },
+      { name: 'This website', text: 'You’re looking at it.', project: 'ghosta-be' },
+      {
+        name: 'Game server proxy',
+        text: 'Now and then I host a server for friends: Minecraft, Palworld, Satisfactory, whatever we’re playing. The mini PC is the proxy in front of it.',
+      },
+    ],
+    quote:
+      'My music streams from my own server. I get everything I like about streaming, and nobody can take a song away from me by unlisting it.',
+    relatedTitle: 'It shows in what I build',
+    related: [
+      { project: 'ripa', text: 'fills that music library with files I keep, tagged and sorted.' },
+      { project: 'b-side-index', text: 'checks my own music server while I browse.' },
+      { project: 'ghosta-be', text: 'is served from that same mini PC.' },
+    ],
   },
   viewer: { label: 'Photo viewer', previous: 'Previous photo', next: 'Next photo', close: 'Close' },
 }

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#8b5cf6" />
+    <link rel="icon" href="/favicon.ico" />
+    <script>
+      // Runs before the first paint, so a saved theme doesn't flash and a Dutch visitor lands on Dutch pages
+      try {
+        const theme = localStorage.getItem('theme')
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme
+
+        const language = localStorage.getItem('language') ?? (navigator.language.startsWith('nl') ? 'nl' : 'en')
+        const path = location.pathname
+        if (language === 'nl' && !/^\/nl(\/|$)/.test(path) && path !== '/404.html') {
+          location.replace('/nl' + (path === '/' ? '' : path.replace(/\/$/, '')) + location.hash)
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

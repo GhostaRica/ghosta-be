@@ -146,6 +146,30 @@ export const en = {
     ],
   },
   viewer: { label: 'Photo viewer', previous: 'Previous photo', next: 'Next photo', close: 'Close' },
+  notFound: {
+    title: 'Page not found',
+    description: 'This page doesn’t exist.',
+    text: 'Maybe it moved, maybe it never existed. The rest of the site is still here.',
+    home: 'Back to the home page',
+    /** A random snek says one of these, in a way that fits how it looks */
+    lines: {
+      yui: 'I searched every page of my spell book. This one isn’t in it.',
+      ensuey: 'Here lies this page. I’m only here for the coffee.',
+      apex: 'I scoped out the whole map. No sign of this page.',
+      arken: 'This page? It’s sleeping with the fishes now.',
+      bum: 'I went through my whole cart. Found money, not your page.',
+      tonkker: 'Sorry. I might have driven over this page.',
+      mycl: 'I’d help you look, but I’m stuck in this jar.',
+      nini: 'This page left town long before I got here, partner.',
+      lammy: 'I ran the experiment twice. The page still doesn’t exist.',
+      slowb: 'Wait… which page were we looking for again?',
+      villaro: 'I guard a lot of treasure, but this page isn’t part of it.',
+      parttime: 'I only work here part-time. This page doesn’t work here at all.',
+      chewy: 'This page didn’t load. Neither did half of my pixels.',
+      juan: 'I galloped across the whole site. Dead end.',
+      starf: 'Not in the sea, not in the sand. This page is gone.',
+    },
+  },
 }
 
 export type Messages = typeof en

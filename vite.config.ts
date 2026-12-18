@@ -1,3 +1,4 @@
+import { rename, rm } from 'node:fs/promises'
 import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 import type {} from 'vite-ssg'
@@ -13,6 +14,10 @@ export default defineConfig({
     // /projects/ripa -> projects/ripa/index.html, which any static web server can serve
     dirStyle: 'nested',
     // / itself shows the English home page until the script in index.html picks the language
-    includedRoutes: () => ['/', ...pages.map((page) => `/en${page}`), ...pages.map((page) => `/nl${page}`)],
+    includedRoutes: () => ['/', ...pages.map((page) => `/en${page}`), ...pages.map((page) => `/nl${page}`), '/en/404'],
+    async onFinished() {
+      await rename('dist/en/404/index.html', 'dist/404.html')
+      await rm('dist/en/404', { recursive: true })
+    },
   },
 })

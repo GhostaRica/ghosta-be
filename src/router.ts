@@ -8,6 +8,7 @@ const ProjectPage = () => import('./pages/ProjectPage.vue')
 const ServerPage = () => import('./pages/ServerPage.vue')
 const HobbiesPage = () => import('./pages/HobbiesPage.vue')
 const SnekdexPage = () => import('./pages/SnekdexPage.vue')
+const NotFoundPage = () => import('./pages/NotFoundPage.vue')
 
 // Every page exists once per language: /en/projects and /nl/projects
 export const routes: RouteRecordRaw[] = [
@@ -29,6 +30,7 @@ export const routes: RouteRecordRaw[] = [
       { path: `${prefix}/hobbies`, component: HobbiesPage, meta },
       { path: `${prefix}/server`, component: ServerPage, meta },
       { path: `${prefix}/sneks`, component: SnekdexPage, meta },
+      { path: `${prefix}/:path(.*)*`, component: NotFoundPage, meta },
     ]
   }),
   // The script in index.html sends / to the visitor's language first; this is the fallback

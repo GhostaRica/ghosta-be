@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 import type {} from 'vite-ssg'
 import { projects } from './src/data/projects.ts'
 
-const pages = ['', '/projects', ...projects.map((p) => `/projects/${p.slug}`), '/hobbies', '/server']
+const pages = ['', '/projects', ...projects.map((p) => `/projects/${p.slug}`), '/hobbies', '/server', '/sneks']
 
 export default defineConfig({
   plugins: [vue()],

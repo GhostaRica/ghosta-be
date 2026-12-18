@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import PeekingSnek from './components/PeekingSnek.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import SnekParty from './components/SnekParty.vue'
 import SiteHeader from './components/SiteHeader.vue'
@@ -12,6 +13,8 @@ import SiteHeader from './components/SiteHeader.vue'
   </main>
 
   <SiteFooter />
+
+  <PeekingSnek />
 
   <SnekParty />
 </template>

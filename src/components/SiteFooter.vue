@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { useI18n } from '../i18n'
+import { useSnekdex } from '../composables/useSnekdex'
 
-const { m } = useI18n()
+const { m, to } = useI18n()
+const { caught, total } = useSnekdex()
 const year = new Date().getFullYear()
 </script>
 
@@ -14,6 +16,8 @@ const year = new Date().getFullYear()
     </div>
 
     <div class="links">
+      <RouterLink v-if="caught.length" :to="to('/sneks')">{{ m.hunt.footer(caught.length, total) }}</RouterLink>
+
       <a href="https://github.com/GhostaRica">GitHub</a>
     </div>
   </footer>

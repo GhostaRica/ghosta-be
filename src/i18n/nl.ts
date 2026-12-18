@@ -26,5 +26,12 @@ export const nl: Messages = {
     cta: 'Bekijk mijn projecten',
     building: 'Waar ik aan bouw',
     all: (count: number) => `Alle ${count} projecten`,
+    serverTitle: 'Het draait op mijn eigen hardware',
+    serverText:
+      'Mijn wachtwoorden, achtergronden en muziek synchroniseren via mijn eigen Nextcloud. Dezelfde mini-pc draait Snatchk en deze website.',
+    serverCta: 'Over de server',
+  },
+  server: {
+    drawing: 'Een Raspberry Pi, met een pijl naar de mini-pc die hem verving',
   },
 }

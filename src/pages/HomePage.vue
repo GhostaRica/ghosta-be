@@ -5,6 +5,7 @@ import heroSmall from '../assets/hero-small.webp'
 import hero from '../assets/hero.webp'
 import PokeableSnek from '../components/PokeableSnek.vue'
 import ProjectCard from '../components/ProjectCard.vue'
+import ServerDrawing from '../components/ServerDrawing.vue'
 import { projects } from '../data/projects'
 import { useI18n } from '../i18n'
 import { usePageMeta } from '../composables/usePageMeta'
@@ -66,6 +67,18 @@ const featured = projects.filter((project) => project.featured)
     <div class="project-grid">
       <ProjectCard v-for="project in featured" :key="project.slug" :project="project" />
     </div>
+  </section>
+
+  <section class="band band--violet split">
+    <div>
+      <h2>{{ m.home.serverTitle }}</h2>
+
+      <p class="lead">{{ m.home.serverText }}</p>
+
+      <BaseButton :to="to('/server')" variant="secondary">{{ m.home.serverCta }}</BaseButton>
+    </div>
+
+    <ServerDrawing />
   </section>
 </template>
 
@@ -174,6 +187,13 @@ h1 {
   }
 }
 
+.split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(2.25rem, 6vw, 5.5rem);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .arrows path {
     opacity: 0.8;
@@ -216,6 +236,11 @@ h1 {
     width: 6rem;
     justify-self: start;
     margin-left: 0.75rem;
+  }
+}
+@media (max-width: 760px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 </style>

@@ -24,6 +24,13 @@ export const en = {
     cta: 'See my projects',
     building: 'What I’ve been building',
     all: (count: number) => `All ${count} projects`,
+    serverTitle: 'It runs on my own hardware',
+    serverText:
+      'My passwords, wallpapers and music sync through my own Nextcloud. The same mini PC runs Snatchk and this website.',
+    serverCta: 'About the server',
+  },
+  server: {
+    drawing: 'A Raspberry Pi, with an arrow to the mini PC that replaced it',
   },
 }
 

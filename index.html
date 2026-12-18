@@ -11,12 +11,10 @@
         const theme = localStorage.getItem('theme')
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme
 
-        // An address without a language (/, or an old link) goes to the remembered or browser language
-        const path = location.pathname
-        if (!/^\/(en|nl)(\/|$)/.test(path) && path !== '/404.html') {
+        // The bare domain goes to the remembered language, or the browser's
+        if (location.pathname === '/') {
           const language = localStorage.getItem('language') ?? (navigator.language.startsWith('nl') ? 'nl' : 'en')
-          const prefix = language === 'nl' ? '/nl' : '/en'
-          location.replace(prefix + path.replace(/\/$/, '') + location.search + location.hash)
+          location.replace(language === 'nl' ? '/nl' : '/en')
         }
       } catch {}
     </script>

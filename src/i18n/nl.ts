@@ -8,4 +8,20 @@ export const nl: Messages = {
     art: 'Snektekeningen door',
     self: 'Deze site draait op mijn eigen server en laadt niets van derden.',
   },
+  snek: {
+    label: 'Por de skeletsnek',
+    lines: ['Hé! Pas op mijn ribben.', 'Bij mij op de server werkt het.', 'De cloud is een mini-pc. Ik heb het nagekeken.', 'Nog één keer en ik roep de rest.'],
+    party: 'Sneks, verzamelen!',
+  },
+  home: {
+    title: 'Roland Moons',
+    description: 'Developer die muziektools, een Discordbot en af en toe een gadget bouwt, en zijn eigen server draait.',
+    photoAlt: 'Roland met zonnebril op de rotsen aan zee',
+    photoCredit: 'Foto door mama',
+    hey: 'Hey!',
+    im: 'Ik ben',
+    scroll: 'Scroll naar beneden',
+    intro: 'Ik ben een developer die graag zelf bezit wat hij gebruikt. Ik bouw muziektools, een Discordbot en af en toe een gadget, en ik draai mijn eigen server.',
+    cta: 'Bekijk mijn projecten',
+  },
 }

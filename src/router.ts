@@ -5,8 +5,8 @@ import HomePage from './pages/HomePage.vue'
 // Every page exists once per language: /en/projects and /nl/projects
 export const routes: RouteRecordRaw[] = [
   ...locales.map((locale): RouteRecordRaw => ({ path: prefixes[locale], component: HomePage, meta: { locale } })),
-  // An address without a language (/, or an old link like /projects) gets the English one
-  { path: '/:path(.*)*', redirect: (to) => prefixes.en + to.path.replace(/\/$/, '') },
+  // The script in index.html sends / to the visitor's language first; this is the fallback
+  { path: '/', redirect: prefixes.en },
 ]
 
 export const scrollBehavior: RouterScrollBehavior = (to, _from, saved) => {

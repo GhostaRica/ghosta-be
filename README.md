@@ -21,7 +21,7 @@ npm run preview   # serve dist/ locally
 
 ## Languages
 
-English pages live at `/en/`, Dutch ones at `/nl/`. The NL/EN link in the header swaps between them and remembers the choice. An address without a language, like `/`, goes to the remembered language, or to Dutch when the browser is set to Dutch, and English otherwise.
+English pages live at `/en/`, Dutch ones at `/nl/`. The NL/EN link in the header swaps between them and remembers the choice. The bare domain `/` goes to the remembered language, or to Dutch when the browser is set to Dutch, and English otherwise.
 
 ## Hosting
 
@@ -32,7 +32,7 @@ location / {
     try_files $uri $uri/index.html =404;
 }
 error_page 404 /404.html;
-
+```
 
 ## Credits
 

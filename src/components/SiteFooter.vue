@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useI18n } from '../i18n'
 
-const { m, to } = useI18n()
+const { m } = useI18n()
 const year = new Date().getFullYear()
 </script>
 

@@ -3,16 +3,9 @@ import { RouterLink, type RouteLocationRaw } from 'vue-router'
 
 withDefaults(
   defineProps<{
-    /** A page on this site: renders a RouterLink */
     to?: RouteLocationRaw
-
-    /** An address elsewhere: renders a plain link */
     href?: string
-
-    /** Primary is violet, secondary is bone (use secondary on violet sections) */
     variant?: 'primary' | 'secondary'
-
-    /** Only for a real button, when there is no `to` or `href` */
     type?: 'button' | 'submit' | 'reset'
   }>(),
   { variant: 'primary', type: 'button' },

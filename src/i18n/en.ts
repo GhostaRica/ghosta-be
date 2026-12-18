@@ -6,6 +6,22 @@ export const en = {
     art: 'Snek art by',
     self: 'This site runs on my own server and loads nothing from third parties.',
   },
+  snek: {
+    label: 'Poke the skeleton snek',
+    lines: ['Hey! Watch the ribs.', 'Runs fine on my server.', 'The cloud is a mini PC. I checked.', 'One more and I’m calling the others.'],
+    party: 'Sneks, assemble!',
+  },
+  home: {
+    title: 'Roland Moons',
+    description: 'Developer who builds music tools, a Discord bot and the odd gadget, and runs his own server.',
+    photoAlt: 'Roland sitting on a rocky shore in sunglasses',
+    photoCredit: 'Photo by mom',
+    hey: 'Hey!',
+    im: 'I’m',
+    scroll: 'Scroll down',
+    intro: 'I’m a developer who likes owning the things I use. I build music tools, a Discord bot and the odd gadget, and I run my own server.',
+    cta: 'See my projects',
+  },
 }
 
 export type Messages = typeof en

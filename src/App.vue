@@ -19,6 +19,5 @@ import SiteHeader from './components/SiteHeader.vue'
 <style scoped>
 main {
   flex: 1;
-  outline: none;
 }
 </style>

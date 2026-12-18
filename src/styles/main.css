@@ -10,8 +10,8 @@
   --accent: light-dark(#6a35d9, #b99cff);
   --sticker: light-dark(#ffffff, #f3ecfa);
 
-  --gutter: max(5vw, 20px);
-  --radius: 18px;
+  --gutter: max(5vw, 1.25rem);
+  --radius: 1.25rem;
   --display: 'Gabarito Variable', 'Trebuchet MS', sans-serif;
   --body: 'Atkinson Hyperlegible Next Variable', 'Segoe UI', sans-serif;
 }
@@ -33,7 +33,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 88px;
+  scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -116,12 +116,12 @@ button {
 
 /* Full-width section with its content centred */
 .band {
-  padding: clamp(56px, 8vw, 104px) max(var(--gutter), calc((100% - 1160px) / 2));
+  padding: clamp(3.5rem, 8vw, 6.5rem) max(var(--gutter), calc((100% - 72.5rem) / 2));
 }
 
 /* Top of a page, leaves room for the fixed header */
 .band--top {
-  padding-top: clamp(120px, 14vw, 168px);
+  padding-top: clamp(7.5rem, 14vw, 10.5rem);
 }
 
 .band--violet {
@@ -131,7 +131,7 @@ button {
 }
 
 .lead {
-  margin-top: 18px;
+  margin-top: 1.25rem;
   font-size: 1.2rem;
 }
 
@@ -144,18 +144,18 @@ button {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
-  gap: 48px 32px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: 3rem 2rem;
 }
 
 /* The header is two rows high on phones */
 @media (max-width: 560px) {
   html {
-    scroll-padding-top: 116px;
+    scroll-padding-top: 7.25rem;
   }
 
   .band--top {
-    padding-top: 148px;
+    padding-top: 9.25rem;
   }
 }
 

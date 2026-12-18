@@ -50,8 +50,8 @@ header {
   z-index: 10;
   display: flex;
   align-items: center;
-  gap: clamp(2px, 1.5vw, 16px);
-  padding: 8px max(var(--gutter), calc((100% - 1160px) / 2));
+  gap: clamp(0.25rem, 1.5vw, 1rem);
+  padding: 0.5rem max(var(--gutter), calc((100% - 72.5rem) / 2));
   background: var(--night-950);
   color: #fff;
 }
@@ -59,7 +59,7 @@ header {
 a {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
+  min-height: 2.75rem;
   color: inherit;
   text-decoration: none;
 }
@@ -77,7 +77,7 @@ nav {
 }
 
 nav a {
-  padding: 0 clamp(6px, 1.5vw, 14px);
+  padding: 0 clamp(0.5rem, 1.5vw, 1rem);
 }
 
 a:hover,
@@ -93,7 +93,7 @@ nav a.router-link-active {
 
 .language {
   justify-content: center;
-  min-width: 44px;
+  min-width: 2.75rem;
   font-weight: 700;
 }
 
@@ -105,7 +105,7 @@ header :focus-visible {
 @media (max-width: 560px) {
   header {
     flex-wrap: wrap;
-    padding-bottom: 2px;
+    padding-bottom: 0.25rem;
   }
 
   nav {

@@ -26,18 +26,18 @@ footer {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px 40px;
-  padding: 36px max(var(--gutter), calc((100% - 1160px) / 2));
+  gap: 1rem 2.5rem;
+  padding: 2.25rem max(var(--gutter), calc((100% - 72.5rem) / 2));
   background: var(--night-950);
   color: #d8cde6;
 }
 
 .links {
   display: flex;
-  gap: 24px;
+  gap: 1.5rem;
 }
 
 p + p {
-  margin-top: 4px;
+  margin-top: 0.25rem;
 }
 </style>

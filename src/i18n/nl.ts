@@ -2,7 +2,6 @@ import type { Messages } from './en'
 
 export const nl: Messages = {
   lang: 'Nederlands',
-  skip: 'Naar de inhoud',
   nav: { label: 'Hoofdmenu', projects: 'Projecten', hobbies: 'Hobby’s', server: 'Server', theme: 'Wissel tussen licht en donker', language: 'English' },
   footer: {
     art: 'Snektekeningen door',
@@ -44,9 +43,6 @@ export const nl: Messages = {
     studyLink: 'Bekijk de opleiding',
     studySnekAlt: 'Snek met een papieren zak op zijn hoofd en een labojas',
   },
-  server: {
-    drawing: 'Een Raspberry Pi, met een pijl naar de mini-pc die hem verving',
-  },
   projects: {
     title: 'Projecten',
     metaTitle: 'Projecten van Roland Moons',
@@ -55,5 +51,8 @@ export const nl: Messages = {
     snekAlt: 'Snek met een grafsteen als hoofd en een mok koffie',
     all: 'Alle projecten',
     filter: 'Filter op onderwerp',
+  },
+  server: {
+    drawing: 'Een Raspberry Pi, met een pijl naar de mini-pc die hem verving',
   },
 }

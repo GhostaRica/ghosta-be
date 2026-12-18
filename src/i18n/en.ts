@@ -1,6 +1,5 @@
 export const en = {
   lang: 'English',
-  skip: 'Skip to content',
   nav: { label: 'Main', projects: 'Projects', hobbies: 'Hobbies', server: 'Server', theme: 'Switch between light and dark', language: 'Nederlands' },
   footer: {
     art: 'Snek art by',
@@ -42,9 +41,6 @@ export const en = {
     studyLink: 'View the programme',
     studySnekAlt: 'Snek with a paper bag on its head and a lab coat',
   },
-  server: {
-    drawing: 'A Raspberry Pi, with an arrow to the mini PC that replaced it',
-  },
   projects: {
     title: 'Projects',
     metaTitle: 'Projects by Roland Moons',
@@ -53,6 +49,9 @@ export const en = {
     snekAlt: 'Snek with a gravestone for a head, holding a mug of coffee',
     all: 'All projects',
     filter: 'Filter by topic',
+  },
+  server: {
+    drawing: 'A Raspberry Pi, with an arrow to the mini PC that replaced it',
   },
 }
 

@@ -1,11 +1,12 @@
 <script setup lang="ts">
 import BaseButton from '../components/core/BaseButton.vue'
+import BaseIcon from '../components/core/BaseIcon.vue'
+import BaseIllustration from '../components/core/BaseIllustration.vue'
 import heroWide from '../assets/hero-wide.webp'
 import heroSmall from '../assets/hero-small.webp'
 import hero from '../assets/hero.webp'
 import PokeableSnek from '../components/PokeableSnek.vue'
 import ProjectCard from '../components/ProjectCard.vue'
-import ServerDrawing from '../components/ServerDrawing.vue'
 import { projects } from '../data/projects'
 import { useI18n } from '../i18n'
 import { usePageMeta } from '../composables/usePageMeta'
@@ -47,11 +48,7 @@ const featured = projects.filter((project) => project.featured)
     </div>
 
     <a class="arrows" href="#work" :aria-label="m.home.scroll">
-      <svg viewBox="0 0 60 72" width="48" height="58" aria-hidden="true">
-        <path d="M2 2 30 32 58 2" />
-        <path d="M2 21 30 51 58 21" />
-        <path d="M2 40 30 70 58 40" />
-      </svg>
+      <BaseIcon name="scroll-arrows" :size="58" />
     </a>
 
     <p class="credit">{{ m.home.photoCredit }}</p>
@@ -78,7 +75,7 @@ const featured = projects.filter((project) => project.featured)
       <BaseButton :to="to('/server')" variant="secondary">{{ m.home.serverCta }}</BaseButton>
     </div>
 
-    <ServerDrawing />
+    <BaseIllustration name="server" :label="m.server.drawing" />
   </section>
 </template>
 
@@ -161,18 +158,15 @@ h1 {
   translate: -50%;
 }
 
-.arrows path {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 3;
+.arrows :deep(path) {
   animation: arrow 2s infinite;
 }
 
-.arrows path:nth-child(1) {
+.arrows :deep(path:nth-child(1)) {
   animation-delay: -1s;
 }
 
-.arrows path:nth-child(2) {
+.arrows :deep(path:nth-child(2)) {
   animation-delay: -0.5s;
 }
 
@@ -195,7 +189,7 @@ h1 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .arrows path {
+  .arrows :deep(path) {
     opacity: 0.8;
   }
 }

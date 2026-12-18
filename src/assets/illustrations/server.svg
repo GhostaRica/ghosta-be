@@ -1,0 +1,35 @@
+<svg viewBox="0 0 620 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Raspberry Pi: every edge going back follows the same slant. Shadows start at the bottom edge -->
+  <ellipse cx="135" cy="332" rx="130" ry="14" fill="#4d22ab" />
+  <path d="M16 300 56 214H254L214 300Z" fill="#3f9a63" />
+  <path d="M16 300H214V318H16Z" fill="#24633d" />
+  <path d="M214 300 254 214V232L214 318Z" fill="#2f7d4e" />
+  <path d="M88.8 229.5H218.8L223.6 219.2H93.6Z" fill="#1a1225" />
+  <path d="M83 274.2H128L140.8 246.7H95.8Z" fill="#1a1225" />
+  <circle cx="54.8" cy="246.7" r="5" fill="#ff5f6d" />
+  <path d="M28 288 33.6 276H69.6L64 288Z" fill="#ddd2ea" />
+  <path d="M28 288H64V300H28Z" fill="#b9abca" />
+  <path d="M64 288 69.6 276V288L64 300Z" fill="#9d8fb3" />
+  <path d="M164.2 271.1 181 235H228L211.2 271.1Z" fill="#ddd2ea" />
+  <path d="M164.2 271.1H211.2V293.1H164.2Z" fill="#b9abca" />
+  <path d="M211.2 271.1 228 235V257L211.2 293.1Z" fill="#9d8fb3" />
+
+  <!-- Arrow -->
+  <path d="M262 190Q300 140 344 166" fill="none" stroke="#f0dcb4" stroke-width="7" stroke-linecap="round" />
+  <path d="M328 144 350 170 317 176" fill="none" stroke="#f0dcb4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Mini PC -->
+  <ellipse cx="474" cy="348" rx="144" ry="14" fill="#4d22ab" />
+  <!-- The lid reaches down behind the rounded corners, so they show without a gap -->
+  <path d="M344 206 374 148H574L604 206Z" fill="#4b3867" />
+  <rect x="344" y="194" width="260" height="140" rx="12" fill="#1a1225" />
+  <path d="M344 206a12 12 0 0 1 12-12H592a12 12 0 0 1 12 12Z" fill="#37284d" />
+  <path d="M382.4 292.3A10 10 0 1 1 369.6 292.3" fill="none" stroke="#f0dcb4" stroke-width="4" stroke-linecap="round" />
+  <path d="M376 287V299" stroke="#f0dcb4" stroke-width="4" stroke-linecap="round" />
+  <rect x="404" y="290" width="36" height="18" rx="3" fill="#5d4a7c" />
+  <rect x="450" y="290" width="36" height="18" rx="3" fill="#5d4a7c" />
+  <circle cx="574" cy="300" r="6" fill="#7be0a0" />
+  <g stroke="#37284d" stroke-width="6" stroke-linecap="round">
+    <path d="M372 230H576M372 248H576M372 266H576" />
+  </g>
+</svg>

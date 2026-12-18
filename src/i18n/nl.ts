@@ -37,6 +37,11 @@ export const nl: Messages = {
       'Tegenwoordig heb ik ook een 3D-printer en een lasergraveerder om ideeën om te zetten in iets dat je kunt vastnemen. Weg van het scherm speel ik gitaar.',
     ],
     hobbiesCta: 'Bekijk wat ik maak',
+    studyTitle: 'Application Development aan Thomas More',
+    study:
+      'Ik studeerde op campus De Nayer in Sint-Katelijne-Waver: betrouwbare applicaties bouwen, Windows- en Linuxsystemen beheren, en het beste halen uit multicore- en GPU-systemen.',
+    studyLink: 'Bekijk de opleiding',
+    studySnekAlt: 'Snek met een papieren zak op zijn hoofd en een labojas',
   },
   server: {
     drawing: 'Een Raspberry Pi, met een pijl naar de mini-pc die hem verving',

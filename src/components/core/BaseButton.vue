@@ -29,6 +29,7 @@ withDefaults(
 <style scoped>
 .btn {
   display: inline-flex;
+  align-items: center;
   gap: 8px;
   min-height: 48px;
   padding: 10px 22px;

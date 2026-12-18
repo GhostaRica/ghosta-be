@@ -35,6 +35,11 @@ export const en = {
       'These days I also have a 3D printer and a laser engraver to turn ideas into things you can hold. Away from the screen, I play guitar.',
     ],
     hobbiesCta: 'See what I make',
+    studyTitle: 'Application Development at Thomas More',
+    study:
+      'I studied at the De Nayer campus in Sint-Katelijne-Waver: building reliable applications, managing Windows and Linux machines, and getting the most out of multicore and GPU systems.',
+    studyLink: 'View the programme',
+    studySnekAlt: 'Snek with a paper bag on its head and a lab coat',
   },
   server: {
     drawing: 'A Raspberry Pi, with an arrow to the mini PC that replaced it',

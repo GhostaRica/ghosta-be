@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ExternalLink } from '@lucide/vue'
 import BaseButton from '../components/core/BaseButton.vue'
 import BaseIcon from '../components/core/BaseIcon.vue'
 import BaseIllustration from '../components/core/BaseIllustration.vue'
@@ -6,6 +7,7 @@ import heroWide from '../assets/hero-wide.webp'
 import heroSmall from '../assets/hero-small.webp'
 import hero from '../assets/hero.webp'
 import roland from '../assets/roland.webp'
+import lammy from '../assets/sneks/lammy.webp'
 import PokeableSnek from '../components/PokeableSnek.vue'
 import ProjectCard from '../components/ProjectCard.vue'
 import { projects } from '../data/projects'
@@ -91,6 +93,22 @@ const featured = projects.filter((project) => project.featured)
 
       <BaseButton :to="to('/hobbies')">{{ m.home.hobbiesCta }}</BaseButton>
     </div>
+  </section>
+
+  <section class="band study">
+    <div>
+      <h2>{{ m.home.studyTitle }}</h2>
+
+      <p class="lead">{{ m.home.study }}</p>
+
+      <BaseButton href="https://thomasmore.be/nl/opleidingen/professionele-bachelor/elektronica-ict/application-development/sint-katelijne-waver/basistraject">
+        <ExternalLink :size="18" aria-hidden="true" />
+        
+        {{ m.home.studyLink }}
+      </BaseButton>
+    </div>
+
+    <img :src="lammy" :alt="m.home.studySnekAlt" width="317" height="480" loading="lazy" />
   </section>
 </template>
 
@@ -196,25 +214,6 @@ h1 {
   }
 }
 
-.split {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  gap: clamp(2.25rem, 6vw, 5.5rem);
-}
-
-.split--photo {
-  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
-}
-
-.portrait {
-  rotate: -2deg;
-}
-
-.lead + p {
-  margin-top: 1em;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .arrows :deep(path) {
     opacity: 0.8;
@@ -241,6 +240,33 @@ h1 {
   margin-bottom: 2.25rem;
 }
 
+.split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(2.25rem, 6vw, 5.5rem);
+}
+
+.split--photo {
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+}
+
+.portrait {
+  rotate: -2deg;
+}
+
+.lead + p {
+  margin-top: 1em;
+}
+
+.study {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 12rem;
+  align-items: center;
+  gap: 3rem;
+  background: var(--surface);
+}
+
 @media (max-width: 560px) {
   .hero {
     padding-top: 7.75rem;
@@ -259,6 +285,7 @@ h1 {
     margin-left: 0.75rem;
   }
 }
+
 @media (max-width: 760px) {
   .split,
   .split--photo {
@@ -268,6 +295,15 @@ h1 {
   .portrait {
     width: min(94%, 21.25rem);
     margin-inline: auto;
+  }
+
+  .study {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.75rem;
+  }
+
+  .study img {
+    width: 8.25rem;
   }
 }
 </style>

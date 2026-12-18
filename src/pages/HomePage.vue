@@ -4,6 +4,8 @@ import heroWide from '../assets/hero-wide.webp'
 import heroSmall from '../assets/hero-small.webp'
 import hero from '../assets/hero.webp'
 import PokeableSnek from '../components/PokeableSnek.vue'
+import ProjectCard from '../components/ProjectCard.vue'
+import { projects } from '../data/projects'
 import { useI18n } from '../i18n'
 import { usePageMeta } from '../composables/usePageMeta'
 
@@ -12,6 +14,8 @@ usePageMeta(
   () => m.value.home.title,
   () => m.value.home.description,
 )
+
+const featured = projects.filter((project) => project.featured)
 </script>
 
 <template>
@@ -50,6 +54,18 @@ usePageMeta(
     </a>
 
     <p class="credit">{{ m.home.photoCredit }}</p>
+  </section>
+
+  <section id="work" class="band">
+    <div class="heading">
+      <h2>{{ m.home.building }}</h2>
+
+      <RouterLink :to="to('/projects')">{{ m.home.all(projects.length) }}</RouterLink>
+    </div>
+
+    <div class="project-grid">
+      <ProjectCard v-for="project in featured" :key="project.slug" :project="project" />
+    </div>
   </section>
 </template>
 
@@ -173,6 +189,15 @@ h1 {
   border-top-left-radius: 0.75rem;
   background: rgb(26 18 37 / 0.75);
   font-size: 0.9rem;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  margin-bottom: 2.25rem;
 }
 
 @media (max-width: 560px) {

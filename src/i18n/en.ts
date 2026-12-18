@@ -6,6 +6,7 @@ export const en = {
     art: 'Snek art by',
     self: 'This site runs on my own server and loads nothing from third parties.',
   },
+  now: 'now',
   snek: {
     label: 'Poke the skeleton snek',
     lines: ['Hey! Watch the ribs.', 'Runs fine on my server.', 'The cloud is a mini PC. I checked.', 'One more and I’m calling the others.'],
@@ -21,6 +22,8 @@ export const en = {
     scroll: 'Scroll down',
     intro: 'I’m a developer who likes owning the things I use. I build music tools, a Discord bot and the odd gadget, and I run my own server.',
     cta: 'See my projects',
+    building: 'What I’ve been building',
+    all: (count: number) => `All ${count} projects`,
   },
 }
 

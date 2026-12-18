@@ -1,27 +1,39 @@
-# GhostWorks
+# ghosta.be
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.1.
+The portfolio site of Roland Moons, at [ghosta.be](https://www.ghosta.be). Built with Vue 3, TypeScript and Vite, with plain CSS.
 
-## Development server
+## Development
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+```sh
+npm install
+npm run dev       # dev server with live reload
+npm run build     # type-check, then write the static site to dist/
+npm run preview   # serve dist/ locally
+```
 
-## Code scaffolding
+## Where things are
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- `src/data/projects.ts`: all project content, in English and Dutch side by side. Add an entry here and its card, page and filter appear by themselves.
+- `src/i18n/en.ts` and `src/i18n/nl.ts`: the rest of the site's text. TypeScript complains when the Dutch file misses something.
+- `src/assets/covers/`: project covers, 900 x 563. `src/assets/screenshots/`: screenshots shown on a project page.
+- `src/pages/`: one component per page. Routes are in `src/router.ts`.
+- `src/styles/main.css`: colours, fonts and shared classes. Other styles sit in the component that uses them.
 
-## Build
+## Languages
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+English pages live at `/en/`, Dutch ones at `/nl/`. The NL/EN link in the header swaps between them and remembers the choice. The bare domain `/` goes to the remembered language, or to Dutch when the browser is set to Dutch, and English otherwise.
 
-## Running unit tests
+## Hosting
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+`npm run build` writes every page as its own HTML file, so any static web server can host `dist/`. With nginx:
 
-## Running end-to-end tests
+```nginx
+location / {
+    try_files $uri $uri/index.html =404;
+}
+error_page 404 /404.html;
+```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## Credits
 
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Snek art by [EN_Suey](https://x.com/EN_Suey).

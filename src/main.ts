@@ -1,6 +1,9 @@
-import { bootstrapApplication } from '@angular/platform-browser';
-import { appConfig } from './app/app.config';
-import { AppComponent } from './app/app.component';
+import '@fontsource-variable/gabarito'
+import '@fontsource-variable/atkinson-hyperlegible-next'
+import './styles/colors.css'
+import './styles/main.css'
+import { ViteSSG } from 'vite-ssg'
+import App from './App.vue'
+import { routes, scrollBehavior } from './router'
 
-bootstrapApplication(AppComponent, appConfig)
-  .catch((err) => console.error(err));
+export const createApp = ViteSSG(App, { routes, scrollBehavior })

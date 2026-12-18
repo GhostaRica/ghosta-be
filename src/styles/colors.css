@@ -1,0 +1,43 @@
+/* The palette: every fixed colour on the site. 50 is the lightest step, 950 the darkest */
+:root {
+  --white: #ffffff;
+
+  /* violet */
+  --violet-50: #f8f5fe;
+  --violet-100: #e0d5fb;
+  --violet-200: #c9b5f7;
+  --violet-300: #af90ee;
+  --violet-400: #8b6eea;
+  --violet-500: #7443e0;
+  --violet-600: #603cb7;
+  --violet-700: #4d3490;
+  --violet-800: #412a67;
+  --violet-900: #2e2245;
+  --violet-950: #1c1824;
+
+  /* bone */
+  --bone-50: #fbf6ee;
+  --bone-100: #f5e9d1;
+  --bone-200: #f0dcb4;
+  --bone-300: #d3c19c;
+  --bone-400: #b6a685;
+  --bone-500: #9b8c6f;
+  --bone-600: #80735a;
+  --bone-700: #665b45;
+  --bone-800: #4d4431;
+  --bone-900: #362e1f;
+  --bone-950: #201a0d;
+
+  /* night */
+  --night-50: #f8f5fe;
+  --night-100: #ddd9e6;
+  --night-200: #c3bdcf;
+  --night-300: #aaa2b8;
+  --night-400: #9188a2;
+  --night-500: #796f8c;
+  --night-600: #625676;
+  --night-700: #4c3f61;
+  --night-800: #37284d;
+  --night-900: #281d38;
+  --night-950: #1a1225;
+}

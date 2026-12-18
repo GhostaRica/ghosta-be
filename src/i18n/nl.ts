@@ -9,6 +9,12 @@ export const nl: Messages = {
   },
   now: 'nu',
   topics: { All: 'Alles', Music: 'Muziek', Web: 'Web', Apps: 'Apps' },
+  links: {
+    code: 'Bekijk de code',
+    download: 'Downloaden',
+    firefox: 'Installeren in Firefox',
+    oldCode: 'Bekijk de code van de eerste versie',
+  },
   snek: {
     label: 'Por de skeletsnek',
     lines: ['Hé! Pas op mijn ribben.', 'Bij mij op de server werkt het.', 'De cloud is een mini-pc. Ik heb het nagekeken.', 'Nog één keer en ik roep de rest.'],
@@ -52,7 +58,20 @@ export const nl: Messages = {
     all: 'Alle projecten',
     filter: 'Filter op onderwerp',
   },
+  project: {
+    metaTitle: (name: string) => `${name} van Roland Moons`,
+    back: 'Alle projecten',
+    facts: 'Over het project',
+    what: 'Wat',
+    when: 'Wanneer',
+    stack: 'Gemaakt met',
+    screenshots: 'Schermafbeeldingen',
+    how: 'Hoe het werkt',
+    history: 'Hoe het zover kwam',
+    next: 'Volgend project',
+  },
   server: {
     drawing: 'Een Raspberry Pi, met een pijl naar de mini-pc die hem verving',
   },
+  viewer: { label: 'Fotoweergave', previous: 'Vorige foto', next: 'Volgende foto', close: 'Sluiten' },
 }

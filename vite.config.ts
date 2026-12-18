@@ -1,8 +1,9 @@
 import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 import type {} from 'vite-ssg'
+import { projects } from './src/data/projects.ts'
 
-const pages = ['', '/projects']
+const pages = ['', '/projects', ...projects.map((p) => `/projects/${p.slug}`)]
 
 export default defineConfig({
   plugins: [vue()],

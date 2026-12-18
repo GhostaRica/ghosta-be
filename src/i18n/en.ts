@@ -7,6 +7,12 @@ export const en = {
   },
   now: 'now',
   topics: { All: 'All', Music: 'Music', Web: 'Web', Apps: 'Apps' },
+  links: {
+    code: 'View the code',
+    download: 'Download',
+    firefox: 'Get it for Firefox',
+    oldCode: 'View the first version’s code',
+  },
   snek: {
     label: 'Poke the skeleton snek',
     lines: ['Hey! Watch the ribs.', 'Runs fine on my server.', 'The cloud is a mini PC. I checked.', 'One more and I’m calling the others.'],
@@ -50,9 +56,22 @@ export const en = {
     all: 'All projects',
     filter: 'Filter by topic',
   },
+  project: {
+    metaTitle: (name: string) => `${name} by Roland Moons`,
+    back: 'All projects',
+    facts: 'Project facts',
+    what: 'What',
+    when: 'When',
+    stack: 'Made with',
+    screenshots: 'Screenshots',
+    how: 'How it works',
+    history: 'How it got here',
+    next: 'Next project',
+  },
   server: {
     drawing: 'A Raspberry Pi, with an arrow to the mini PC that replaced it',
   },
+  viewer: { label: 'Photo viewer', previous: 'Previous photo', next: 'Next photo', close: 'Close' },
 }
 
 export type Messages = typeof en

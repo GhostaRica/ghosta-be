@@ -1,8 +1,10 @@
 import type { RouteRecordRaw, RouterScrollBehavior } from 'vue-router'
+import { findProject } from './data/projects'
 import { locales, prefixes } from './i18n'
 import HomePage from './pages/HomePage.vue'
 
 const ProjectsPage = () => import('./pages/ProjectsPage.vue')
+const ProjectPage = () => import('./pages/ProjectPage.vue')
 
 // Every page exists once per language: /en/projects and /nl/projects
 export const routes: RouteRecordRaw[] = [
@@ -12,6 +14,15 @@ export const routes: RouteRecordRaw[] = [
     return [
       { path: prefix, component: HomePage, meta },
       { path: `${prefix}/projects`, component: ProjectsPage, meta },
+      {
+        path: `${prefix}/projects/:slug`,
+        component: ProjectPage,
+        props: true,
+        meta,
+        beforeEnter: (to) => {
+          if (!findProject(String(to.params.slug))) return { path: `${prefix}/404`, replace: true }
+        },
+      },
     ]
   }),
   // The script in index.html sends / to the visitor's language first; this is the fallback

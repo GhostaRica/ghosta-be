@@ -18,7 +18,10 @@ const side = ref<'left' | 'right'>('right')
 const top = ref(50)
 const peeking = ref(false)
 const justCaught = ref<Snek>()
+/** A fresh button each visit, so a snek never slides across from the last one */
+const visit = ref(0)
 let timers: ReturnType<typeof setTimeout>[] = []
+let toastTimer: ReturnType<typeof setTimeout> | undefined
 
 function clearTimers() {
   timers.forEach(clearTimeout)
@@ -29,6 +32,9 @@ function hideIn(snekPage: boolean) {
   clearTimers()
   peeking.value = false
   snek.value = undefined
+  justCaught.value = undefined
+  clearTimeout(toastTimer)
+  visit.value++
   if (snekPage) return
 
   const left = sneks.filter((s) => s.id !== OWNER_SNEK && !caught.value.includes(s.id))
@@ -48,7 +54,8 @@ function onCatch() {
   justCaught.value = snek.value
   peeking.value = false
   clearTimers()
-  timers.push(setTimeout(() => (justCaught.value = undefined), 7000))
+  clearTimeout(toastTimer)
+  toastTimer = setTimeout(() => (justCaught.value = undefined), 7000)
 }
 
 // Waits a moment after the page opens, so the saved sneks are loaded before one is picked
@@ -59,12 +66,16 @@ onMounted(() => {
     { immediate: true },
   )
 })
-onUnmounted(clearTimers)
+onUnmounted(() => {
+  clearTimers()
+  clearTimeout(toastTimer)
+})
 </script>
 
 <template>
   <button
     v-if="snek"
+    :key="visit"
     type="button"
     class="peek"
     :class="[side, { out: peeking }]"
@@ -97,7 +108,18 @@ onUnmounted(clearTimers)
   padding: 0;
   border: 0;
   background: none;
-  transition: translate 0.6s cubic-bezier(0.3, 1.4, 0.5, 1);
+  visibility: hidden;
+  transition:
+    translate 0.6s cubic-bezier(0.3, 1.4, 0.5, 1),
+    visibility 0s 0.6s;
+}
+
+/* Hidden and unclickable once it has slid away, shown right away when it leans in */
+.peek.out {
+  visibility: visible;
+  transition:
+    translate 0.6s cubic-bezier(0.3, 1.4, 0.5, 1),
+    visibility 0s;
 }
 
 .peek img {
@@ -107,13 +129,13 @@ onUnmounted(clearTimers)
 /* Hidden just past the edge, then leaning in */
 .right {
   right: 0;
-  translate: 110% 0;
+  translate: 160% 0;
   rotate: -18deg;
 }
 
 .left {
   left: 0;
-  translate: -110% 0;
+  translate: -160% 0;
   rotate: 18deg;
 }
 

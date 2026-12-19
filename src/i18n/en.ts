@@ -123,6 +123,19 @@ export const en = {
       ['Processor', 'Intel Core i5-6500T, 4 cores at 2.5 GHz'],
       ['Memory', 'Saved from old laptops'],
     ],
+    stats: {
+      title: 'Right now',
+      intro: 'Live from the mini PC, refreshed every minute.',
+      services: { site: 'This website', nextcloud: 'Nextcloud', snatchk: 'Snatchk' },
+      online: 'online',
+      offline: 'offline',
+      window: (days: number) =>
+        days >= 365 ? 'Uptime over the last year.' : days === 1 ? 'Uptime over the last day.' : `Uptime over the last ${days} days.`,
+      storage: 'Storage',
+      storageOf: (total: string) => `used of ${total}`,
+      power: 'Processor',
+      powerNote: 'power use right now',
+    },
     runsTitle: 'What runs on it',
     runs: [
       {

@@ -125,6 +125,19 @@ export const nl: Messages = {
       ['Processor', 'Intel Core i5-6500T, 4 kernen op 2,5 GHz'],
       ['Geheugen', 'Uit oude laptops gehaald'],
     ],
+    stats: {
+      title: 'Op dit moment',
+      intro: 'Live van de mini-pc, elke minuut ververst.',
+      services: { site: 'Deze website', nextcloud: 'Nextcloud', snatchk: 'Snatchk' },
+      online: 'online',
+      offline: 'offline',
+      window: (days: number) =>
+        days >= 365 ? 'Uptime over het afgelopen jaar.' : days === 1 ? 'Uptime over de laatste dag.' : `Uptime over de laatste ${days} dagen.`,
+      storage: 'Opslag',
+      storageOf: (total: string) => `gebruikt van ${total}`,
+      power: 'Processor',
+      powerNote: 'stroomverbruik op dit moment',
+    },
     runsTitle: 'Wat erop draait',
     runs: [
       {

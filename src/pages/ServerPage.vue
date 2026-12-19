@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import miniPc from '../assets/mini-pc.webp'
 import BaseIllustration from '../components/core/BaseIllustration.vue'
+import ServerStats from '../components/ServerStats.vue'
 import { findProject, inLocale } from '../data/projects'
 import { useI18n } from '../i18n'
 import { usePageMeta } from '../composables/usePageMeta'
@@ -71,6 +72,8 @@ const projectName = (slug: string) => {
       </dl>
     </div>
   </section>
+
+  <ServerStats />
 
   <section class="band band--violet">
     <blockquote>{{ m.server.quote }}</blockquote>
